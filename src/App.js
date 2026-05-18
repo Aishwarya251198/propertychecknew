@@ -1317,33 +1317,6 @@ const Card = ({ children, deep = false, style = {} }) => (
   </div>
 );
 
-const Warning = ({ children, title = "Owner warning" }) => (
-  <div
-    style={{
-      background: C.warnBg,
-      border: `1px solid ${C.warnBorder}`,
-      borderLeft: `3px solid ${C.warnBorder}`,
-      padding: "14px 18px",
-      borderRadius: 3,
-      margin: "16px 0",
-    }}
-  >
-    <div
-      style={{
-        fontSize: 10.5,
-        letterSpacing: "0.2em",
-        textTransform: "uppercase",
-        color: C.warnText,
-        fontWeight: 700,
-        marginBottom: 6,
-      }}
-    >
-      ⚠  {title}
-    </div>
-    <div style={{ color: C.charcoal, fontSize: 14, lineHeight: 1.6 }}>{children}</div>
-  </div>
-);
-
 // "View Assumptions" trigger — small icon-style button that opens a modal
 const DataButton = ({ assumptionId, onOpen, label = "View Assumptions" }) => (
   <button
